@@ -219,6 +219,7 @@ button[disabled]{opacity:.6;cursor:default}
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px">ご希望の日時<span style="font-size: 12px; color: #4A5654">第3希望くらいまでご記入ください</span><textarea name="dates" rows="3" style="width: 100%; min-height: 52px; padding: 12px 14px; font-size: 16px; color: #1C2B2C; background: #FFFFFF; border: 1px solid #B9AF99; border-radius: 4px"></textarea></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px">LINEの表示名<span style="font-size: 12px; color: #4A5654">公式LINEでご連絡するときの確認に使います</span><input name="line" style="width: 100%; min-height: 52px; padding: 12px 14px; font-size: 16px; color: #1C2B2C; background: #FFFFFF; border: 1px solid #B9AF99; border-radius: 4px"></label>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px">いま気になっていること<textarea name="note" rows="4" style="width: 100%; min-height: 52px; padding: 12px 14px; font-size: 16px; color: #1C2B2C; background: #FFFFFF; border: 1px solid #B9AF99; border-radius: 4px"></textarea></label>
+<input type="hidden" name="formType" value="tsukineka-session">
 <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px">
 <label style="display: flex; align-items: flex-start; gap: 10px; font-size: 14px"><input type="checkbox" name="agree" required style="width: 20px; height: 20px; margin-top: 4px"><span><a href="privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>に同意します</span></label>
 <p id="apply-error" role="alert" hidden style="margin: 0; color: #8A3B2E; font-size: 14px"></p>
@@ -290,7 +291,7 @@ button[disabled]{opacity:.6;cursor:default}
 
 <script>
 (function(){
-var ENDPOINT='';
+var ENDPOINT='https://script.google.com/macros/s/AKfycbydOHvzToSdoFCT7c04uNPAHGHrPZo0SPhiem5Qa9WzzVozobxpBE4-VQpk-QBh58pl/exec';
 var f=document.getElementById('apply-form');if(!f)return;
 if(ENDPOINT){f.hidden=false;document.getElementById('apply-closed').hidden=true;}
 f.addEventListener('submit',function(ev){
